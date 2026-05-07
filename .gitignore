@@ -1,0 +1,20 @@
+# Composer
+/vendor/
+
+# CodeIgniter 4
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/sessions/*
+!/writable/sessions/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
